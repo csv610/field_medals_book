@@ -65,7 +65,7 @@ A pre-built PDF is available in the repository root: [`field_medals.pdf`](field_
 ```
 .
 ├── field_medals.tex          # Main LaTeX file
-├── field_medals.pdf          # Compiled book (1,721 pages)
+├── field_medals.pdf          # Compiled book (624 pages)
 ├── frontpage.png             # Cover image
 ├── chapters/                 # Individual chapter files
 │   ├── 1936_jesse_douglas.tex
